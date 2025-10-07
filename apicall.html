@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+
+<body>
+
+
+    <script>
+
+
+        const settings = {
+	async: true,
+	crossDomain: true,
+	url: 'https://open-weather13.p.rapidapi.com/city?city=hyderabad&lang=EN',
+	method: 'GET',
+	headers: {
+		'x-rapidapi-key': '2ad68e37cdmshc7c093e2895318fp1231a7jsne5ca8a6b80e1',
+		'x-rapidapi-host': 'open-weather13.p.rapidapi.com'
+	}
+};
+
+$.ajax(settings).done(function (response) {
+	console.log(response);
+});
+
+
+
+    </script>
+
+
+
+
+</body>
+
+</html>
